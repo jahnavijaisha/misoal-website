@@ -1,0 +1,2 @@
+# Optional dependency for training/loading the informational model; base API does not need it.
+scikit-learn>=1.4,<2.0

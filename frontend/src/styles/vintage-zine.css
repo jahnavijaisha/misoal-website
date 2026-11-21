@@ -1,0 +1,177 @@
+:root {
+  --paper-bg: #f4f4f2;
+  --sheet-white: #ffffff;
+  --ink-dark: #222222;
+  --ink-muted: #666666;
+  --hairline: #dcdcdc;
+  --sage: #688378;
+  --terracotta: #d48c75;
+}
+
+*,
+*::before,
+*::after {
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+.vintage-zine-page {
+  min-height: 100vh;
+  color: var(--ink-dark);
+  background: var(--paper-bg);
+  font-family: "Space Mono", monospace;
+}
+
+.vintage-zine-login-shell {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(320px, 0.9fr);
+  gap: clamp(2rem, 6vw, 5.5rem);
+  width: min(100% - 3rem, 1120px);
+  min-height: 100vh;
+  margin-inline: auto;
+  align-items: center;
+  padding-block: clamp(2rem, 7vh, 5rem);
+}
+
+.vintage-zine-masthead {
+  margin: 0;
+  color: var(--ink-dark);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(3.25rem, 8vw, 7.5rem);
+  font-weight: 500;
+  line-height: 0.94;
+  letter-spacing: -0.055em;
+}
+
+.vintage-zine-masthead em {
+  font-weight: 400;
+}
+
+.vintage-zine-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.vintage-zine-tabs a,
+.vintage-zine-tabs button {
+  padding: 0.85rem 0;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  color: var(--ink-muted);
+  background: transparent;
+  font-family: "Oswald", Impact, sans-serif;
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  line-height: 1;
+  text-decoration: none;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.vintage-zine-tabs a[aria-current="page"],
+.vintage-zine-tabs button[aria-selected="true"] {
+  border-bottom-color: var(--ink-dark);
+  color: var(--ink-dark);
+}
+
+.vintage-zine-metadata {
+  color: var(--ink-muted);
+  font-family: "Space Mono", monospace;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.6;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.vintage-zine-collage-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(0.5rem, 1.5vw, 1.25rem);
+  align-items: start;
+}
+
+.vintage-zine-collage-grid > * {
+  min-width: 0;
+}
+
+.vintage-zine-collage-grid img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.vintage-zine-auth-box {
+  padding: clamp(1.5rem, 4vw, 2.75rem);
+  border: 1px solid #222222;
+  background: var(--sheet-white);
+}
+
+.vintage-zine-settings {
+  border: 1px solid var(--ink-dark);
+  background: var(--sheet-white);
+}
+
+.vintage-zine-settings-title {
+  color: var(--ink-dark);
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 500;
+}
+
+.vintage-zine-visibility {
+  margin: 1.5rem 0 0;
+  padding: 1rem 0 0;
+  border: 0;
+  border-top: 1px solid var(--hairline);
+}
+
+.vintage-zine-visibility legend {
+  padding: 0;
+  color: var(--ink-dark);
+  font-family: "Oswald", Impact, sans-serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+}
+
+.vintage-zine-visibility-options {
+  display: flex;
+  margin-top: 0.75rem;
+}
+
+.vintage-zine-visibility-options button {
+  flex: 1;
+  padding: 0.7rem 1rem;
+  border: 1px solid var(--ink-dark);
+  color: var(--ink-dark);
+  background: var(--sheet-white);
+  font-family: "Oswald", Impact, sans-serif;
+  letter-spacing: 0.12em;
+  cursor: pointer;
+}
+
+.vintage-zine-visibility-options button + button {
+  border-left: 0;
+}
+
+.vintage-zine-visibility-options button[aria-pressed="true"] {
+  color: var(--sheet-white);
+  background: var(--sage);
+}
+
+.vintage-zine-visibility-options button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+@media (max-width: 720px) {
+  .vintage-zine-login-shell {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.5rem;
+    width: min(100% - 2rem, 540px);
+    align-content: center;
+  }
+}

@@ -1,0 +1,14 @@
+﻿backend/.env
+PrivacyShield/backend/.env
+PrivacyMonitor/backend/.env
+.env
+backend/.venv/
+PrivacyShield/backend/.venv/
+PrivacyMonitor/backend/.venv/
+__pycache__/
+*.py[cod]
+frontend/node_modules/
+frontend/dist/
+PrivacyMonitor/frontend/node_modules/
+PrivacyMonitor/frontend/dist/
+PrivacyMonitor/backend/.test-deps/
